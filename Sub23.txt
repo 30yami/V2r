@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://8afd464f-223d-4672-990b-1c6a2b174563@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/v2ray_configs_pools
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#🪔75@oneclickvpnkeys
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?mode=auto&path=/api/v2/nl-xhttp/&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=ru-nltw1.wemakecode.ru#@V2ray_Alpha🫑 1
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.17.239:443?mode=gun&security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&allowInsecure=0&sni=1.55-p1.kdns.fr#@NexGozar | 14
@@ -503,3 +502,4 @@ vless://a1b702f5-b57b-4531-8de8-2826e698f231@178.105.92.231:8080?security=realit
 vless://a1cf2f59-ffe0-4cb3-8c68-e6abf44726fc@leviko-nl0448.shopingggg.ir:443?security=reality&encryption=none&pbk=MYmnKEaJyfk1HrBaKg3AvYebp-sP3rZRNh9MnOcKgXY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.tradingview.com&sid=705f0a232571#@Shh_Proxy-New⁹
 vless://a1fbffe9-8e5a-5a0e-9333-045d32eccd59@france.cloudpath.live:443?security=reality&encryption=none&pbk=dp4zdTaX89_Ls34gM_x8BSBTx50p4X7asR3H1q_jIn4&headerType=none&fp=chrome&type=tcp&sni=microsoft.com&sid=b00e098b#@TanhaNet⭐️
 vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@172.67.143.104:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#@WallWeb Acqua 🇨🇦-IP
+vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@wallweb-a214.acq.lat:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#@WallWeb Acqua 🇨🇦

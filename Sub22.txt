@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://6bd94ee9-3c63-43d2-8f19-31570cfbef25@narcod-ping.numallaf.shop:58978?type=tcp&path=/&host=zula.ir&headerType=http&security=none#-ray4fw14
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#📟72@oneclickvpnkeys
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#🇷🇸 Join+Telegram:@Farah_VPN 🇷🇸
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=chrome#تو کانال نتورلد نباشید قطع میشن@networld_vpn
@@ -503,3 +502,4 @@ vless://8ab62809-5fcb-4826-a09c-75e36c4aecef@hiccuped-tacos.sports-streams.org:4
 vless://8adcefc9-36cd-4dd4-8aac-12f76e3da0a1@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=kabibe594.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#@FarazV2ray
 vless://8adcefc9-36cd-4dd4-8aac-12f76e3da0a1@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/&security=tls&encryption=none&insecure=0&host=ukoijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#@v2ray_configs_pools
 vless://8aeda8e3-dd32-4071-bcbb-f793e646eb13@soskeynets.panel11.ru:443?security=reality&flow=xtls-rprx-vision&sni=fin1.panel11.ru&fp=chrome&pbk=lQ8pnlOU0kqS77TA7Fftl8nSzktXLzFpOLGqCZEAhjg&sid=aaec521b22bbe6cb#🇫🇮139905 | ⚡️Telegram = t.me/SOSkeyNET
+vless://8afd464f-223d-4672-990b-1c6a2b174563@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/v2ray_configs_pools

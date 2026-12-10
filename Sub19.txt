@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?security=tls&type=ws&path=/&host=lfk45ky1.zibayeman.com&sni=lfk45ky1.zibayeman.com&fp=chrome&encryption=none#🇨🇦06 | ⚡Telegram = t.me/ex_proxies
 vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?security=tls&type=ws&path=/&host=lfk45ky1.zibayeman.com&sni=lfk45ky1.zibayeman.com&fp=chrome&encryption=none#🇨🇦11 | ⚡Telegram = t.me/ex_proxies
 vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?security=tls&type=ws&path=/&host=lfk45ky1.zibayeman.com&sni=lfk45ky1.zibayeman.com&fp=chrome&encryption=none#🇨🇦15 | ⚡Telegram = t.me/ex_proxies
 vless://351a6c8f-82cd-4f0e-a91b-d94a03878d3e@leviko-nl0341.shopingggg.ir:2083?path=/vless-ws?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=speedtestmark.com#@v2ray313 کانالمون 🚗
@@ -503,3 +502,4 @@ vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=realit
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@V2raySamanbot
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@proxy_online_net
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#@v2rayyng7Hamrahaval💙
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#✅  @vistav2ray کانال ما ✅

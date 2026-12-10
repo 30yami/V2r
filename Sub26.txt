@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://d1cafeeb-2861-4d1e-a462-38f16442f5b2@199.232.78.159:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=google.com#@prrofile_purple | ViP ⚡
 vless://d1cafeeb-2861-4d1e-a462-38f16442f5b2@wwww.qarvian.ir:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=copy_az_channel_NUFiLTER_i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=google.com#@prrofile_purple | ViP ⚡
 vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@SUR.Deev-Guard.ir:15470?security=&encryption=mlkem768x25519plus.native.0rtt.zxPnV8JfYCCBaYEMhAz0LUK2vVHy4JlbyNoQGAL_zFE&headerType=none&type=tcp#@v2ray313 کانالمون 🍅
 vless://d2042070-c247-4226-a3ac-15337923e00d@45.196.208.84:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=zr8_rtHm86s_G1gfRwNtunStGngYZSdYkA3PyBFXpDg&security=reality&sid=28047c78b3f5ee2c&sni=storage.yandex.net&type=tcp#🇪🇸139848 | ⚡️Telegram = t.me/SOSkeyNET
@@ -503,3 +502,4 @@ vless://e8c61352-444f-4154-ba34-9d3141154a8d@172.64.155.209:8443?path=/uploader.
 vless://e901dc50-5de5-4e7f-920d-9069a14dbd3c@angelmh.cv:2873?mode=stream-up&path=/&security=tls&encryption=none&extra={"mode":"stream-up","xPaddingBytes":"100-1000"}&insecure=0&host=angelmh.cv&fp=chrome&type=xhttp&allowInsecure=0&sni=ang-el.ir#@ange1Vpn🛜کانال تلگرام ما
 vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#@ConfigV2RayNG
 vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#@hex_proxy ⁸
+vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#🇮🇷241148 | ⚡️Telegram = t.me/SOSkeyNET
